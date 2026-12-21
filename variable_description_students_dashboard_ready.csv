@@ -1,0 +1,25 @@
+No.,Variable,Origin,Description,Python dtype,Data type,Measurement level,Unique values,Range / example values
+1,Student_ID,Original,Unique identifier of each student,int64,Categorical (identifier),Nominal,705,"1, 2, 3 ..."
+2,Age,Original,Age of the student in years,int64,Numerical (discrete),Ratio,7,18 to 24
+3,Gender,Original,Gender of the student (Male / Female),object,Categorical,Nominal,2,"Female, Male"
+4,Academic_Level,Original,"Education level: High School, Undergraduate, Graduate",object,Categorical,Ordinal,3,"Undergraduate, Graduate, High School"
+5,Country,Original,Country where the student lives,object,Categorical,Nominal,110,"India, USA, Canada ..."
+6,Avg_Daily_Usage_Hours,Original,Average hours per day spent on social media,float64,Numerical (continuous),Ratio,67,1.5 to 8.5
+7,Most_Used_Platform,Original,Social media platform the student uses most,object,Categorical,Nominal,12,"Instagram, TikTok, Facebook ..."
+8,Affects_Academic_Performance,Original,Whether the student feels social media affects their studies (Yes / No),object,Categorical (binary),Nominal,2,"Yes, No"
+9,Sleep_Hours_Per_Night,Original,Average hours of sleep per night,float64,Numerical (continuous),Ratio,59,3.8 to 9.6
+10,Mental_Health_Score,Original,"Self-rated mental health, 1 (poor) to 10 (excellent)",int64,Numerical (discrete),Ordinal,6,4 to 9
+11,Relationship_Status,Original,"Single, In Relationship or Complicated",object,Categorical,Nominal,3,"Single, In Relationship, Complicated"
+12,Conflicts_Over_Social_Media,Original,Number of relationship conflicts caused by social media,int64,Numerical (discrete),Ratio,6,0 to 5
+13,Addicted_Score,Original,"Social media addiction score, 1 (low) to 10 (high)",int64,Numerical (discrete),Ordinal,8,2 to 9
+14,Usage_Band,Added in preprocessing,"Daily usage grouped: Under 3 h, 3-5 h, 5-7 h, 7 h or more",object,Categorical (derived),Ordinal,4,"3-5 h, 5-7 h, 7 h or more ..."
+15,Sleep_Band,Added in preprocessing,"Sleep grouped: Under 6 h, 6-7 h, 7-8 h, 8 h or more",object,Categorical (derived),Ordinal,4,"7-8 h, 6-7 h, Under 6 h ..."
+16,Sleeps_Under_7h,Added in preprocessing,Whether the student sleeps less than 7 hours (Yes / No),object,"Categorical (derived, binary)",Nominal,2,"Yes, No"
+17,Addiction_Level,Added in preprocessing,"Addicted_Score grouped: Low (2-4), Moderate (5-6), High (7-9)",object,Categorical (derived),Ordinal,3,"High (7-9), Moderate (5-6), Low (2-4)"
+18,Mental_Health_Level,Added in preprocessing,"Mental_Health_Score grouped: Low (4-5), Medium (6-7), High (8-9)",object,Categorical (derived),Ordinal,3,"Medium (6-7), Low (4-5), High (8-9)"
+19,Academic_Impact_Flag,Added in preprocessing,"1 if Affects_Academic_Performance is Yes, else 0",int64,"Numerical code (derived, binary)",Nominal,2,0 to 1
+20,Academic_Level_Order,Added in preprocessing,"Sort code: 1 High School, 2 Undergraduate, 3 Graduate",int64,Numerical code (derived),Ordinal,3,1 to 3
+21,Country_Group_Size,Added in preprocessing,Number of students from the same country,int64,"Numerical (derived, discrete)",Ratio,13,1 to 53
+22,Country_Grouped,Added in preprocessing,"Country, with countries under 20 students merged into ""Other""",object,Categorical (derived),Nominal,16,"Other (under 20 students), India, USA ..."
+23,Flag_Near_Duplicate,Added in preprocessing,Yes if the record matches another apart from Student_ID,object,"Categorical (derived, binary)",Nominal,2,"No, Yes"
+24,Flag_Usage_Outlier,Added in preprocessing,Yes if daily usage is outside the IQR fences (1.5 x IQR rule),object,"Categorical (derived, binary)",Nominal,2,"No, Yes"
