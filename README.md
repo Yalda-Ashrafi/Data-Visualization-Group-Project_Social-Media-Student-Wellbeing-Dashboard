@@ -23,23 +23,6 @@ School of Computing and Informatics, Albukhary International University
 
 ---
 
-##  Table of Contents
-
-- [About the Project](#-about-the-project)
-- [Key Findings](#-key-findings)
-- [Dashboard Preview](#-dashboard-preview)
-- [Dataset](#-dataset)
-- [Project Workflow](#-project-workflow)
-- [Data Preprocessing](#-data-preprocessing)
-- [Exploratory Data Analysis](#-exploratory-data-analysis)
-- [Visualisations](#-visualisations)
-- [Interactive Dashboard Features](#-interactive-dashboard-features)
-- [Repository Structure](#-repository-structure)
-- [How to Use This Repository](#-how-to-use-this-repository)
-- [Team](#-team)
-
----
-
 ##  About the Project
 
 Social media is part of almost every student's day. This project explores how students' social media use relates to their **sleep**, **mental health** and **perceived academic performance**, and presents these relationships in an **interactive Tableau dashboard** that students, lecturers and student-support services can use to make data-driven decisions.
@@ -214,12 +197,6 @@ Work was done on one branch per team member and merged into `main` through pull 
 
 ---
 
-##  How to Use This Repository
-
-**View the dashboard (no install needed)**
-1. Open the [Tableau Public link](PASTE_YOUR_TABLEAU_PUBLIC_LINK_HERE).
-2. Start on **Overview**, use the filters on the right, and click any bar to filter the other charts.
-3. Click **Explore by country →** to open the **Deep dive** dashboard.
 
 **Open the workbook in Tableau**
 1. Install the free [Tableau Public](https://public.tableau.com/app/discover) desktop app.
