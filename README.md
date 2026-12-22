@@ -8,14 +8,17 @@ Data-Visualization-Group-Project
 **CCS3133 Information Visualisation · Group Project · Yalda Group (BCS3B)**
 School of Computing and Informatics, Albukhary International University
 
-![Tableau]()
-![Python]()
-![pandas]()
-![Google Colab]()
-![Kaggle]()
+![Tableau](https://github.com/Yalda-Ashrafi/Data-Visualization-Group-Project_Social-Media-Student-Wellbeing-Dashboard/blob/15b486d55417557f5fa9ea5c1e9e70e43219f081/Screenshot%202026-12-22%20163231.png)
+![Python](https://github.com/Yalda-Ashrafi/Data-Visualization-Group-Project_Social-Media-Student-Wellbeing-Dashboard/blob/15b486d55417557f5fa9ea5c1e9e70e43219f081/Screenshot%202026-12-22%20163320.png)
+![pandas](https://github.com/Yalda-Ashrafi/Data-Visualization-Group-Project_Social-Media-Student-Wellbeing-Dashboard/blob/15b486d55417557f5fa9ea5c1e9e70e43219f081/Screenshot%202026-12-22%20163401.png)
+![Google Colab](https://github.com/Yalda-Ashrafi/Data-Visualization-Group-Project_Social-Media-Student-Wellbeing-Dashboard/blob/15b486d55417557f5fa9ea5c1e9e70e43219f081/Screenshot%202026-12-22%20163420.png)
+![Kaggle](https://github.com/Yalda-Ashrafi/Data-Visualization-Group-Project_Social-Media-Student-Wellbeing-Dashboard/blob/15b486d55417557f5fa9ea5c1e9e70e43219f081/Screenshot%202026-12-22%20163438.png)
 
-**[🔗 Open the live dashboard on Tableau Public]()**
+![Kaggle](https://github.com/Yalda-Ashrafi/Data-Visualization-Group-Project_Social-Media-Student-Wellbeing-Dashboard/blob/15b486d55417557f5fa9ea5c1e9e70e43219f081/Screenshot%202026-12-22%20163504.png)
 
+![Screenshot](https://github.com/Yalda-Ashrafi/Data-Visualization-Group-Project_Social-Media-Student-Wellbeing-Dashboard/blob/15b486d55417557f5fa9ea5c1e9e70e43219f081/Screenshot%202026-12-22%20163759.png)
+![Screenshot 1](https://github.com/Yalda-Ashrafi/Data-Visualization-Group-Project_Social-Media-Student-Wellbeing-Dashboard/blob/15b486d55417557f5fa9ea5c1e9e70e43219f081/Screenshot%202026-12-22%20163759.png)
+![screenshot 2](https://github.com/Yalda-Ashrafi/Data-Visualization-Group-Project_Social-Media-Student-Wellbeing-Dashboard/blob/15b486d55417557f5fa9ea5c1e9e70e43219f081/Screenshot%202026-12-22%20163945.png)
 </div>
 
 ---
@@ -71,11 +74,6 @@ Social media is part of almost every student's day. This project explores how st
 > The data come from a one-time, self-reported survey, so these results show **associations**, not causes.
 
 ---
-
-## Dashboard Preview
-
-### Overview dashboard
-![Overview dashboard](screenshots/overview.png)
 
 ### Deep dive dashboard
 ![Deep dive dashboard](screenshots/deep_dive.png)
@@ -248,8 +246,4 @@ Work was done on one branch per team member and merged into `main` through pull 
 
 ---
 
-<div align="center">
 
-Made with ☕ and a lot of screen time by **Yalda Group** · December 2026
-
-</div>
