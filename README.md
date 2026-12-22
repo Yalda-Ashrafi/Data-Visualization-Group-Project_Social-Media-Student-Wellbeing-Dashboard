@@ -1,26 +1,26 @@
 Data-Visualization-Group-Project
 <div align="center">
 
-# 📱 Screen Time and Student Wellbeing
+# Screen Time and Student Wellbeing
 
 ### An Interactive Dashboard for Exploring Social Media Usage, Sleep Patterns, and Perceived Academic Impact
 
 **CCS3133 Information Visualisation · Group Project · Yalda Group (BCS3B)**
 School of Computing and Informatics, Albukhary International University
 
-![Tableau](https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Dataset-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
+![Tableau]()
+![Python]()
+![pandas]()
+![Google Colab]()
+![Kaggle]()
 
-**[🔗 Open the live dashboard on Tableau Public](PASTE_YOUR_TABLEAU_PUBLIC_LINK_HERE)**
+**[🔗 Open the live dashboard on Tableau Public]()**
 
 </div>
 
 ---
 
-## 📌 Table of Contents
+##  Table of Contents
 
 - [About the Project](#-about-the-project)
 - [Key Findings](#-key-findings)
@@ -37,7 +37,7 @@ School of Computing and Informatics, Albukhary International University
 
 ---
 
-## 🎯 About the Project
+##  About the Project
 
 Social media is part of almost every student's day. This project explores how students' social media use relates to their **sleep**, **mental health** and **perceived academic performance**, and presents these relationships in an **interactive Tableau dashboard** that students, lecturers and student-support services can use to make data-driven decisions.
 
@@ -56,23 +56,23 @@ Social media is part of almost every student's day. This project explores how st
 
 ---
 
-## 💡 Key Findings
+##  Key Findings
 
 | | Finding |
 |---|---|
-| 🎓 | **64%** of students feel social media hurts their studies (453 of 705) |
-| ⏱️ | Students spend **4.9 hours a day** on social media on average |
-| 😴 | Heavier use goes with less sleep (**Spearman ρ = −0.81**), about 43 minutes less sleep per extra hour of use |
-| 📉 | Average sleep falls from **8.2 h** (under 3 h of use) to **5.1 h** (7 h or more) |
-| 🧠 | Addiction score has the strongest link with mental health (**ρ = −0.95**) |
-| 📲 | WhatsApp (6.5 h) and TikTok (5.3 h) users spend the most time online; LinkedIn users the least (2.5 h) |
-| 🏫 | High-school students use social media most (5.5 h) and sleep least, but only 27 are in the sample |
+|  **64%** of students feel social media hurts their studies (453 of 705) |
+|  Students spend **4.9 hours a day** on social media on average |
+|  Heavier use goes with less sleep (**Spearman ρ = −0.81**), about 43 minutes less sleep per extra hour of use |
+|  Average sleep falls from **8.2 h** (under 3 h of use) to **5.1 h** (7 h or more) |
+|  Addiction score has the strongest link with mental health (**ρ = −0.95**) |
+|  WhatsApp (6.5 h) and TikTok (5.3 h) users spend the most time online; LinkedIn users the least (2.5 h) |
+|  High-school students use social media most (5.5 h) and sleep least, but only 27 are in the sample |
 
 > The data come from a one-time, self-reported survey, so these results show **associations**, not causes.
 
 ---
 
-## 🖥️ Dashboard Preview
+## Dashboard Preview
 
 ### Overview dashboard
 ![Overview dashboard](screenshots/overview.png)
@@ -82,7 +82,7 @@ Social media is part of almost every student's day. This project explores how st
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 | Property | Details |
 |---|---|
@@ -116,7 +116,7 @@ Social media is part of almost every student's day. This project explores how st
 
 ---
 
-## 🔄 Project Workflow
+## Project Workflow
 
 ```
  ┌──────────────────┐   ┌──────────────────┐   ┌──────────────────┐   ┌──────────────────┐   ┌──────────────────┐
@@ -129,7 +129,7 @@ Social media is part of almost every student's day. This project explores how st
 
 ---
 
-## 🧹 Data Preprocessing
+##  Data Preprocessing
 
 The raw file was never edited. Every check ran on a copy, every decision was logged, and the cleaned file passed **15 of 15** automated validation checks.
 
@@ -155,7 +155,7 @@ The raw file was never edited. Every check ran on a copy, every decision was log
 
 ---
 
-## 🔍 Exploratory Data Analysis
+##  Exploratory Data Analysis
 
 Techniques used: descriptive statistics, frequency analysis, histograms, box plots, normality tests (Shapiro–Wilk), Spearman correlation, Mann–Whitney U, Kruskal–Wallis and chi-square tests.
 
@@ -171,7 +171,7 @@ All numeric variables are non-normal (Shapiro–Wilk p < 0.05), so rank-based (n
 
 ---
 
-## 📈 Visualisations
+## Visualisations
 
 Seven charts were built in Tableau Public, each titled with the question it answers:
 
@@ -189,7 +189,7 @@ Plus **5 KPI tiles**: 705 students · 4.9 h average daily use · 6.9 h average s
 
 ---
 
-## ⚙️ Interactive Dashboard Features
+##  Interactive Dashboard Features
 
 | Feature | Details |
 |---|---|
@@ -202,7 +202,7 @@ Plus **5 KPI tiles**: 705 students · 4.9 h average daily use · 6.9 h average s
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 Work was done on one branch per team member and merged into `main` through pull requests.
 
@@ -216,7 +216,7 @@ Work was done on one branch per team member and merged into `main` through pull 
 
 ---
 
-## 🚀 How to Use This Repository
+##  How to Use This Repository
 
 **View the dashboard (no install needed)**
 1. Open the [Tableau Public link](PASTE_YOUR_TABLEAU_PUBLIC_LINK_HERE).
@@ -234,7 +234,7 @@ Work was done on one branch per team member and merged into `main` through pull 
 
 ---
 
-## 👥 Team
+## Team
 
 | Member | Student ID | Role |
 |---|---|---|
