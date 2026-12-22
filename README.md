@@ -17,7 +17,6 @@ School of Computing and Informatics, Albukhary International University
 ![Kaggle](https://github.com/Yalda-Ashrafi/Data-Visualization-Group-Project_Social-Media-Student-Wellbeing-Dashboard/blob/15b486d55417557f5fa9ea5c1e9e70e43219f081/Screenshot%202026-12-22%20163504.png)
 
 ![Screenshot](https://github.com/Yalda-Ashrafi/Data-Visualization-Group-Project_Social-Media-Student-Wellbeing-Dashboard/blob/15b486d55417557f5fa9ea5c1e9e70e43219f081/Screenshot%202026-12-22%20163759.png)
-![Screenshot 1](https://github.com/Yalda-Ashrafi/Data-Visualization-Group-Project_Social-Media-Student-Wellbeing-Dashboard/blob/15b486d55417557f5fa9ea5c1e9e70e43219f081/Screenshot%202026-12-22%20163759.png)
 ![screenshot 2](https://github.com/Yalda-Ashrafi/Data-Visualization-Group-Project_Social-Media-Student-Wellbeing-Dashboard/blob/15b486d55417557f5fa9ea5c1e9e70e43219f081/Screenshot%202026-12-22%20163945.png)
 </div>
 
