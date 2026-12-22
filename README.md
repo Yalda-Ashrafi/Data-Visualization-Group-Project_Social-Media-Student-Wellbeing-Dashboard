@@ -1,4 +1,4 @@
-Data-Visualization-Group-Project
+
 <div align="center">
 
 # Screen Time and Student Wellbeing
@@ -57,9 +57,6 @@ Social media is part of almost every student's day. This project explores how st
 > The data come from a one-time, self-reported survey, so these results show **associations**, not causes.
 
 ---
-
-### Deep dive dashboard
-![Deep dive dashboard](screenshots/deep_dive.png)
 
 ---
 
