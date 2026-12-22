@@ -1,0 +1,12 @@
+Added column,Rule used to rebuild it,Matching records,Result
+Usage_Band,"Avg_Daily_Usage_Hours: <3, 3 to <5, 5 to <7, 7 or more",705 / 705,PASS
+Sleep_Band,"Sleep_Hours_Per_Night: <6, 6 to <7, 7 to <8, 8 or more",705 / 705,PASS
+Sleeps_Under_7h,Yes if Sleep_Hours_Per_Night < 7,705 / 705,PASS
+Addiction_Level,"Addicted_Score: 2-4 Low, 5-6 Moderate, 7-9 High",705 / 705,PASS
+Mental_Health_Level,"Mental_Health_Score: 4-5 Low, 6-7 Medium, 8-9 High",705 / 705,PASS
+Academic_Impact_Flag,"1 if Affects_Academic_Performance is Yes, else 0",705 / 705,PASS
+Academic_Level_Order,"High School 1, Undergraduate 2, Graduate 3",705 / 705,PASS
+Country_Group_Size,Count of students per Country,705 / 705,PASS
+Country_Grouped,"Country if 20+ students, else ""Other (under 20 students)""",705 / 705,PASS
+Flag_Near_Duplicate,Yes if all columns except Student_ID match another record,705 / 705,PASS
+Flag_Usage_Outlier,"Yes if usage < 1.55 or > 8.35 (Q1 4.10, Q3 5.80, IQR 1.70)",705 / 705,PASS
